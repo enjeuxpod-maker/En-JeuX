@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>En-jeu(x) — Là où le sport devient débat</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="Un podcast qui prend le sport comme point d'entrée pour questionner les grands enjeux de notre société. Débats, regards croisés et réflexions, avec Axelle & Noé.">
+
+<meta property="og:title" content="En-jeu(x) — Là où le sport devient débat">
+<meta property="og:description" content="Le sport comme point d'entrée pour questionner les grands enjeux de société. Avec Axelle & Noé.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Schibsted+Grotesk:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0D1124;          /* deep navy-black from the logo */
+    --ink-2:#161C3A;        /* raised navy surface */
+    --cobalt:#2746CE;       /* the accent blue from the logo */
+    --cobalt-bright:#5C7BF5;/* lighter blue for dark backgrounds / hover */
+    --paper:#FAFAF7;        /* warm off-white field */
+    --paper-2:#F0F0EA;      /* panel */
+    --line:#E1E1D8;         /* hairline */
+    --line-dark:rgba(255,255,255,.14);
+    --muted:#565E76;        /* secondary blue-grey text */
+    --muted-on-dark:#9AA3C4;
+
+    --display:'Archivo',system-ui,sans-serif;
+    --body:'Schibsted Grotesk',system-ui,sans-serif;
+    --mono:'DM Mono','SF Mono',ui-monospace,monospace;
+
+    --maxw:1180px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--body);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  ::selection{background:var(--cobalt);color:#fff}
+
+  .wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,56px)}
+
+  /* ---------- shared display bits ---------- */
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--cobalt);
+    display:inline-flex;
+    align-items:center;
+    gap:.5ch;
+  }
+  .eyebrow::before{content:"(";opacity:.55}
+  .eyebrow::after{content:")";opacity:.55}
+
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--paper) 86%, transparent);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    height:64px;gap:24px;
+  }
+  .nav-mark{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:1.06rem;letter-spacing:-.01em}
+  .nav-mark .x{color:var(--cobalt)}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{
+    font-size:.9rem;font-weight:600;color:var(--muted);
+    position:relative;padding:4px 0;transition:color .2s var(--ease);
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+    background:var(--cobalt);transition:width .25s var(--ease);
+  }
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff;font-weight:600;font-size:.86rem;
+    padding:9px 16px;border-radius:999px;
+    transition:transform .2s var(--ease),background .2s var(--ease);
+  }
+  .nav-cta:hover{background:var(--cobalt);transform:translateY(-1px)}
+  @media(max-width:760px){ .nav-links{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;padding-block:clamp(56px,11vw,128px) clamp(48px,8vw,96px)}
+
+  .hero-inner{position:relative;z-index:2;max-width:920px}
+  .hero .eyebrow{opacity:0;animation:rise .7s .05s var(--ease) forwards}
+
+  .wordmark{
+    font-family:var(--display);
+    font-weight:900;
+    letter-spacing:-.01em;
+    line-height:.9;
+    text-transform:uppercase;
+  }
+  .wordmark .x{color:var(--cobalt)}
+
+  .hero-mark{
+    font-size:clamp(3.6rem,14vw,11rem);
+    margin-top:.28em;
+    display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.18em;
+  }
+  .hero-mark .seg{opacity:0;transform:translateY(26px);display:inline-block;animation:rise .8s var(--ease) forwards}
+  .hero-mark .seg:nth-child(1){animation-delay:.12s}
+  .hero-mark .seg:nth-child(2){animation-delay:.20s}
+  .hero-mark .seg:nth-child(3){animation-delay:.28s}
+
+
+  .tagline{
+    font-family:var(--display);font-weight:800;
+    font-size:clamp(1.5rem,4.4vw,2.9rem);line-height:1.04;
+    letter-spacing:-.02em;margin-top:.5em;max-width:14ch;
+    opacity:0;animation:rise .8s .5s var(--ease) forwards;
+  }
+  .lede{
+    font-size:clamp(1rem,1.5vw,1.18rem);color:var(--muted);
+    max-width:54ch;margin-top:1.3em;line-height:1.6;
+    opacity:0;animation:rise .8s .58s var(--ease) forwards;
+  }
+  .hero-actions{
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:2.1em;
+    opacity:0;animation:rise .8s .66s var(--ease) forwards;
+  }
+  .byline{
+    margin-top:1.7em;font-family:var(--mono);font-size:.78rem;
+    color:var(--muted);letter-spacing:.03em;
+    opacity:0;animation:rise .8s .74s var(--ease) forwards;
+  }
+  .byline b{color:var(--ink);font-weight:500}
+
+  @keyframes rise{to{opacity:1;transform:none}}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-weight:600;font-size:.95rem;border-radius:999px;
+    padding:13px 22px;transition:transform .2s var(--ease),background .2s var(--ease),box-shadow .2s var(--ease);
+    border:1.5px solid transparent;cursor:pointer;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{background:var(--cobalt);color:#fff;box-shadow:0 8px 22px -10px rgba(39,70,206,.7)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(39,70,206,.8)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+  .btn-on-dark{background:#fff;color:var(--ink)}
+  .btn-on-dark:hover{transform:translateY(-2px);background:var(--cobalt);color:#fff}
+  .btn-ghost-dark{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-ghost-dark:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
+
+  /* ---------- generic section ---------- */
+  .section{padding-block:clamp(64px,9vw,118px)}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,60px)}
+  .section-title{
+    font-family:var(--display);font-weight:800;letter-spacing:-.02em;
+    font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.02;max-width:18ch;
+  }
+  .count{font-family:var(--mono);font-size:.8rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+
+  /* ---------- principle ---------- */
+  .principle{border-top:1px solid var(--line)}
+  .principle-statement{
+    font-family:var(--display);font-weight:700;letter-spacing:-.02em;
+    font-size:clamp(1.7rem,4.6vw,3.1rem);line-height:1.06;max-width:16ch;
+  }
+  .principle-statement .em{color:var(--cobalt)}
+  .principle-note{color:var(--muted);max-width:50ch;margin-top:1.4em;font-size:1.05rem;line-height:1.6}
+  .principle-note .mult{font-family:var(--mono);color:var(--cobalt);font-weight:500}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(44px,6vw,68px);border-radius:14px;overflow:hidden}
+  .pillar{background:var(--paper);padding:30px 26px 34px;transition:background .25s var(--ease)}
+  .pillar:hover{background:#fff}
+  .pillar-k{font-family:var(--mono);font-size:.74rem;color:var(--cobalt);letter-spacing:.08em}
+  .pillar h3{font-family:var(--display);font-weight:800;font-size:1.3rem;margin:.7em 0 .45em;letter-spacing:-.01em}
+  .pillar p{color:var(--muted);font-size:.97rem;line-height:1.55}
+  @media(max-width:720px){ .pillars{grid-template-columns:1fr} }
+
+  /* ---------- question band (inverted) ---------- */
+  .band{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .band .wrap{position:relative;z-index:2;padding-block:clamp(70px,10vw,120px)}
+  .band-kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt-bright)}
+  .band-q{
+    font-family:var(--display);font-weight:900;letter-spacing:-.02em;
+    font-size:clamp(2rem,6vw,4.4rem);line-height:1.0;margin:.4em 0 .5em;max-width:16ch;
+  }
+  .band-sub{color:var(--muted-on-dark);max-width:46ch;font-size:1.05rem}
+
+  /* ---------- listen / player ---------- */
+  .listen{border-top:1px solid var(--line)}
+  .player-card{
+    background:var(--ink);border-radius:18px;padding:clamp(18px,2.4vw,26px);
+    box-shadow:0 30px 60px -34px rgba(13,17,36,.6);
+  }
+  .player-card iframe{display:block;width:100%;border:0;border-radius:12px}
+  .player-hint{margin-top:14px;font-family:var(--mono);font-size:.74rem;color:var(--muted);letter-spacing:.03em;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+
+  /* ---------- episodes ---------- */
+  .episodes{border-top:1px solid var(--line)}
+  .ep-list{border-top:1px solid var(--ink)}
+  .ep{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;
+    gap:8px 30px;padding:clamp(24px,3vw,34px) 0;
+    border-bottom:1px solid var(--line);
+    position:relative;transition:background .25s var(--ease);
+  }
+  .ep:hover{background:#fff}
+  .ep-main{grid-column:1;min-width:0}
+  .ep-cross{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--cobalt);font-weight:500}
+  .ep-cross .op{opacity:.5;margin-inline:.5ch}
+  .ep-title{font-family:var(--display);font-weight:800;font-size:clamp(1.18rem,2.3vw,1.62rem);letter-spacing:-.01em;margin:.4em 0 .15em;line-height:1.12}
+  .ep-guest{color:var(--ink);font-weight:600}
+  .ep-part{font-family:var(--mono);font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-left:.4ch}
+  .ep-desc{color:var(--muted);font-size:.98rem;line-height:1.55;max-width:62ch;margin-top:.35em}
+  .ep-side{grid-column:2;display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:18px;text-align:right}
+  .ep-meta{font-family:var(--mono);font-size:.76rem;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
+  .ep-meta .dot{opacity:.5;margin-inline:.4ch}
+  .ep-play{
+    display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.86rem;
+    color:var(--ink);white-space:nowrap;transition:gap .2s var(--ease),color .2s var(--ease);
+  }
+  .ep-play svg{width:15px;height:15px;transition:transform .2s var(--ease)}
+  .ep:hover .ep-play{color:var(--cobalt)}
+  .ep:hover .ep-play svg{transform:translateX(4px)}
+  @media(max-width:680px){
+    .ep{grid-template-columns:1fr}
+    .ep-side{grid-column:1;flex-direction:row;align-items:center;justify-content:space-between;text-align:left;margin-top:6px}
+  }
+
+  /* ---------- voices ---------- */
+  .voices{background:var(--paper-2);border-top:1px solid var(--line)}
+  .voices-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(32px,5vw,64px);align-items:center}
+  .voices-mark{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.92;font-size:clamp(2.6rem,7vw,5.2rem)}
+  .voices-mark .amp{color:var(--cobalt)}
+  .voices-body p{color:var(--muted);font-size:clamp(1.02rem,1.6vw,1.18rem);line-height:1.6}
+  .voices-body p+p{margin-top:1em}
+  .voices-body strong{color:var(--ink);font-weight:600}
+  @media(max-width:760px){ .voices-grid{grid-template-columns:1fr;gap:28px} }
+
+  /* ---------- subscribe / footer ---------- */
+  .subscribe{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .subscribe .wrap{position:relative;z-index:2;padding-block:clamp(72px,10vw,120px)}
+  .sub-title{font-family:var(--display);font-weight:900;letter-spacing:-.02em;font-size:clamp(2rem,5.5vw,4rem);line-height:1.0;max-width:14ch}
+  .sub-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:2em}
+
+  footer{background:var(--ink);color:var(--muted-on-dark);border-top:1px solid var(--line-dark)}
+  .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-block:30px}
+  .foot-mark{font-family:var(--display);font-weight:900;text-transform:uppercase;color:#fff;letter-spacing:-.01em;font-size:1.05rem}
+  .foot-mark .x{color:var(--cobalt-bright)}
+  .foot-meta{font-family:var(--mono);font-size:.74rem;letter-spacing:.04em}
+
+  /* ---------- scroll reveal ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  :focus-visible{outline:2.5px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none}
+    .hero .eyebrow,.hero-mark .seg,.tagline,.lede,.hero-actions,.byline{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-mark" href="#top">En-jeu<span class="x">(x)</span></a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#principe">Le principe</a>
+      <a href="#ecoute">À l'écoute</a>
+      <a href="#episodes">Épisodes</a>
+      <a href="#voix">Les voix</a>
+    </nav>
+    <a class="nav-cta" href="https://open.spotify.com/show/61F9H73P6lHFPrmDkt5TnQ" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85Zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.16a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.57 11.24 1.32.37.22.49.71.25 1.07Zm.11-2.84C14.8 9.16 9.4 8.98 6.3 9.92a.94.94 0 1 1-.54-1.8c3.56-1.08 9.52-.87 13.28 1.36a.94.94 0 0 1-.96 1.61Z"/></svg>
+      Spotify
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Podcast · Sport &amp; société</span>
+
+      <h1 class="hero-mark wordmark" aria-label="En-jeu(x)">
+        <span class="seg">EN</span><span class="seg">JEU</span><span class="seg x">(X)</span>
+      </h1>
+
+      <p class="tagline">Là où le sport devient débat.</p>
+
+      <p class="lede">Un podcast qui prend le sport comme point d'entrée pour questionner les grands enjeux de notre société. Débats, regards croisés et réflexions sur ce que le jeu révèle de nos valeurs, de nos comportements et de notre époque.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://open.spotify.com/show/61F9H73P6lHFPrmDkt5TnQ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85Zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.16a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.57 11.24 1.32.37.22.49.71.25 1.07Zm.11-2.84C14.8 9.16 9.4 8.98 6.3 9.92a.94.94 0 1 1-.54-1.8c3.56-1.08 9.52-.87 13.28 1.36a.94.94 0 0 1-.96 1.61Z"/></svg>
+          Écouter sur Spotify
+        </a>
+        <a class="btn btn-ghost" href="https://podcasts.apple.com/fr/podcast/en-jeu-x/id1885389230" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.48c-.05-.4-.07-1.02.01-1.46.08-.42.5-2.66.5-2.66s-.13-.26-.13-.64c0-.6.35-1.05.78-1.05.37 0 .55.28.55.61 0 .37-.24.93-.36 1.45-.1.43.22.78.64.78.77 0 1.36-.81 1.36-1.99 0-1.04-.75-1.77-1.81-1.77-1.24 0-1.96.93-1.96 1.88 0 .37.14.77.32 .99.04.04.04.08.03.13l-.13.53c-.02.08-.07.1-.16.06-.6-.28-.97-1.15-.97-1.85 0-1.51 1.1-2.9 3.17-2.9 1.66 0 2.96 1.18 2.96 2.77 0 1.65-1.04 2.98-2.49 2.98-.49 0-.94-.25-1.1-.55l-.3 1.14c-.11.42-.4.95-.6 1.27A10 10 0 1 0 12 2Z"/></svg>
+          Apple Podcasts
+        </a>
+      </div>
+
+      <p class="byline">Avec <b>Axelle &amp; Noé</b> · Nouveaux épisodes chaque mois</p>
+    </div>
+  </section>
+
+  <!-- PRINCIPLE -->
+  <section class="section principle" id="principe">
+    <div class="wrap">
+      <span class="eyebrow reveal">Le principe</span>
+      <h2 class="principle-statement reveal">On part du terrain.<br>On finit par <span class="em">la société.</span></h2>
+      <p class="principle-note reveal">Chaque épisode croise le sport avec ce qu'il met en jeu&nbsp;: <span class="mult">sport&nbsp;×&nbsp;économie</span>, <span class="mult">sport&nbsp;×&nbsp;école</span>, <span class="mult">sport&nbsp;×&nbsp;inégalités</span>, <span class="mult">sport&nbsp;×&nbsp;émotion</span>. Le jeu n'est qu'un point d'entrée — ce qui nous intéresse, c'est ce qu'il révèle.</p>
+
+      <div class="pillars reveal">
+        <div class="pillar">
+          <span class="pillar-k">01 — Débats</span>
+          <h3>Prendre position</h3>
+          <p>Des sujets qui dérangent, abordés sans langue de bois ni consensus mou.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-k">02 — Regards croisés</span>
+          <h3>Confronter</h3>
+          <p>Des invités et des points de vue qui se rencontrent pour éclairer la même question.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-k">03 — Réflexions</span>
+          <h3>Prendre du recul</h3>
+          <p>Le temps long pour comprendre ce que le sport dit, vraiment, de notre époque.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTION BAND -->
+  <section class="band">
+    <div class="wrap">
+      <span class="band-kicker reveal">La question qui traverse la saison</span>
+      <p class="band-q reveal">La France est-elle vraiment un pays de sport&nbsp;?</p>
+      <p class="band-sub reveal">On y revient épisode après épisode — avec des chiffres, des témoignages et des invités qui ont façonné le sport français.</p>
+    </div>
+  </section>
+
+  <!-- LISTEN -->
+  <section class="section listen" id="ecoute">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow reveal">À l'écoute</span>
+          <h2 class="section-title reveal" style="margin-top:.5em">Tous les épisodes, directement ici.</h2>
+        </div>
+      </div>
+      <div class="player-card reveal">
+        <iframe
+          src="https://open.spotify.com/embed/show/61F9H73P6lHFPrmDkt5TnQ?utm_source=generator&theme=0"
+          height="420" loading="lazy" allowfullscreen
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          title="Lecteur Spotify — En-jeu(x)"></iframe>
+        <p class="player-hint">
+          <span>▸ Lecture directe</span>
+          <span>·</span>
+          <span>Disponible aussi sur Apple Podcasts</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EPISODES -->
+  <section class="section episodes" id="episodes">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow reveal">Épisodes</span>
+          <h2 class="section-title reveal" style="margin-top:.5em">Le sport, croisé.</h2>
+        </div>
+        <span class="count reveal">7 épisodes · Saison 1</span>
+      </div>
+
+      <div class="ep-list">
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> ÉMOTION</span>
+            <h3 class="ep-title"><span class="ep-guest">Lionel Chamoulaud</span> — Dans les coulisses de l'émotion sportive <span class="ep-part">Partie 2</span></h3>
+            <p class="ep-desc">Que se passe-t-il derrière les moments qui nous font vibrer&nbsp;? Suite de l'immersion dans les coulisses du sport français : préparation, pression, émotions, et le regard de ceux qui en racontent les plus grandes histoires.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">29 min <span class="dot">·</span> 15 mai 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/4Q8ZtGRn6qEBnHnlhAixJ1" target="_blank" rel="noopener" aria-label="Écouter la partie 2 avec Lionel Chamoulaud">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> ÉMOTION</span>
+            <h3 class="ep-title"><span class="ep-guest">Lionel Chamoulaud</span> — Dans les coulisses de l'émotion sportive <span class="ep-part">Partie 1</span></h3>
+            <p class="ep-desc">Préparation, pression, émotion : Lionel Chamoulaud nous emmène dans les coulisses du sport français et fait entendre la voix de celles et ceux qui en racontent les grandes histoires.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">31 min <span class="dot">·</span> 30 avr. 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/6NeNhLNj9YRX4rBBTiX8Mv" target="_blank" rel="noopener" aria-label="Écouter la partie 1 avec Lionel Chamoulaud">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> ÉCONOMIE</span>
+            <h3 class="ep-title"><span class="ep-guest">Jean-Claude Darmon</span> — À la rencontre de l'argentier</h3>
+            <p class="ep-desc">Figure du marketing sportif français, Jean-Claude Darmon partage parcours et souvenirs pour décrypter la question centrale du podcast. Entre économie, politique et mémoire, un regard sur les contradictions du modèle sportif français.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">40 min <span class="dot">·</span> 25 mars 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/7KE3IYu0VWF4sfFO0yVUYC" target="_blank" rel="noopener" aria-label="Écouter l'épisode avec Jean-Claude Darmon">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> ÉCOLE</span>
+            <h3 class="ep-title">Sport scolaire en Europe : où se situe la France&nbsp;?</h3>
+            <p class="ep-desc">Angleterre, Allemagne, Norvège : trois modèles de sport scolaire comparés. Volume de pratique, place de la compétition, habitudes des jeunes — de quoi mettre le système français en perspective.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">11 min <span class="dot">·</span> 11 mars 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/7wbbtBJHh9UqlFYYFodciP" target="_blank" rel="noopener" aria-label="Écouter l'épisode sur le sport scolaire en Europe">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> ÉCOLE</span>
+            <h3 class="ep-title">Le sport intrascolaire, un levier sous-estimé&nbsp;?</h3>
+            <p class="ep-desc">Accessible, proche du quotidien des jeunes et tourné vers le collectif plutôt que la performance, le sport intrascolaire pourrait réduire les inégalités d'accès. Encore faut-il le reconnaître comme un vrai outil d'inclusion.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">9 min <span class="dot">·</span> 28 janv. 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/4F0qCz0oEgRMlxC34ErimR" target="_blank" rel="noopener" aria-label="Écouter l'épisode sur le sport intrascolaire">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> QUOTIDIEN</span>
+            <h3 class="ep-title">Le sport quand on trouve le temps&nbsp;!</h3>
+            <p class="ep-desc">Entre journées chargées et contraintes d'accès, le sport devient une variable d'ajustement. Des salariés aux jeunes, la pratique régulière reste un défi très inégalement partagé.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">8 min <span class="dot">·</span> 28 janv. 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/2R1Xv1upeJHp7tbIaqQ8hM" target="_blank" rel="noopener" aria-label="Écouter l'épisode sur le temps et le sport">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="ep reveal">
+          <div class="ep-main">
+            <span class="ep-cross">SPORT <span class="op">×</span> INÉGALITÉS</span>
+            <h3 class="ep-title">Tous sur la même ligne de départ&nbsp;?</h3>
+            <p class="ep-desc">Coût des équipements, normes sociales, regard des autres : tous les jeunes ne disposent pas des mêmes chances de pratiquer. Le sport reste loin d'être un espace réellement ouvert à tous.</p>
+          </div>
+          <div class="ep-side">
+            <span class="ep-meta">8 min <span class="dot">·</span> 28 janv. 2026</span>
+            <a class="ep-play" href="https://open.spotify.com/episode/7DzGvBQ9ItQCJv3TVA1sJj" target="_blank" rel="noopener" aria-label="Écouter l'épisode sur les inégalités d'accès au sport">Écouter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section voices" id="voix">
+    <div class="wrap">
+      <span class="eyebrow reveal">Les voix</span>
+      <div class="voices-grid" style="margin-top:1.2em">
+        <h2 class="voices-mark reveal">Axelle<br><span class="amp">&amp;</span> Noé</h2>
+        <div class="voices-body reveal">
+          <p>Deux voix, un même réflexe : <strong>prendre le sport au sérieux.</strong> Pas seulement comme spectacle ou résultat, mais comme un miroir tendu à la société.</p>
+          <p>Au fil des épisodes, Axelle et Noé reçoivent des invités, croisent les analyses et transforment chaque match, chaque chiffre et chaque souvenir en débat. Économie, école, inégalités, émotion — ils tirent le fil jusqu'à ce que le sport raconte autre chose que lui-même.</p>
+          <p>Le résultat&nbsp;: un rendez-vous où l'on vient autant pour le jeu que pour ce qui se joue derrière.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe">
+    <div class="wrap">
+      <h2 class="sub-title reveal">Ne manquez aucun débat.</h2>
+      <div class="sub-actions reveal">
+        <a class="btn btn-on-dark" href="https://open.spotify.com/show/61F9H73P6lHFPrmDkt5TnQ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85Zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.16a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.57 11.24 1.32.37.22.49.71.25 1.07Zm.11-2.84C14.8 9.16 9.4 8.98 6.3 9.92a.94.94 0 1 1-.54-1.8c3.56-1.08 9.52-.87 13.28 1.36a.94.94 0 0 1-.96 1.61Z"/></svg>
+          Suivre sur Spotify
+        </a>
+        <a class="btn btn-ghost-dark" href="https://podcasts.apple.com/fr/podcast/en-jeu-x/id1885389230" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.48c-.05-.4-.07-1.02.01-1.46.08-.42.5-2.66.5-2.66s-.13-.26-.13-.64c0-.6.35-1.05.78-1.05.37 0 .55.28.55.61 0 .37-.24.93-.36 1.45-.1.43.22.78.64.78.77 0 1.36-.81 1.36-1.99 0-1.04-.75-1.77-1.81-1.77-1.24 0-1.96.93-1.96 1.88 0 .37.14.77.32 .99.04.04.04.08.03.13l-.13.53c-.02.08-.07.1-.16.06-.6-.28-.97-1.15-.97-1.85 0-1.51 1.1-2.9 3.17-2.9 1.66 0 2.96 1.18 2.96 2.77 0 1.65-1.04 2.98-2.49 2.98-.49 0-.94-.25-1.1-.55l-.3 1.14c-.11.42-.4.95-.6 1.27A10 10 0 1 0 12 2Z"/></svg>
+          Apple Podcasts
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap foot">
+      <span class="foot-mark">En-jeu<span class="x">(x)</span></span>
+      <span class="foot-meta">Là où le sport devient débat</span>
+      <span class="foot-meta">© 2026 · Axelle &amp; Noé</span>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  // Scroll reveal
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
+</body>
+</html>
